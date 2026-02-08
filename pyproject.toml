@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "yby6_video_mcp_server"
+name = "iflow-mcp_yangbuyiya-yby6_video_mcp_server"
 version = "1.0.2"
 description = "全网短视频/图集去水印链接提取、视频文本内容提取MCP服务 @yangbuyiya"
 readme = "README.md"
